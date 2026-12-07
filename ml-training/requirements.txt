@@ -1,0 +1,6 @@
+# Optional PyTorch training dependencies (for training & exporting ela_tamper.onnx)
+# Inference in backend/ uses lightweight onnxruntime + OpenCV without requiring PyTorch.
+torch>=2.3.0
+torchvision>=0.18.0
+onnx>=1.16.0
+
